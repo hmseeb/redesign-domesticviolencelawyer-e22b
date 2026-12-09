@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://missdemeanordefense.com/sitemap.xml
+Sitemap: https://redesign-domesticviolencelawyer-e22.vercel.app/sitemap.xml
