@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/admin",
+      "destination": "https://vision.leadrai.com/site-admin/site-fdf26b11c3227b9a12408ef3624bd649ccaa",
+      "permanent": false
+    }
+  ]
+}
