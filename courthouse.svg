@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 680">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#102435"/><stop offset="1" stop-color="#506c78"/>
+    </linearGradient>
+    <pattern id="stone" width="13" height="20" patternUnits="userSpaceOnUse">
+      <rect width="13" height="20" fill="#dfbb88"/>
+      <path d="M0 0v20M4 0v20" stroke="#ffe7bb" stroke-width="2"/>
+    </pattern>
+    <g id="column">
+      <path fill="#213140" d="M0 0h87v600H0z"/>
+      <path fill="url(#stone)" d="M6 0h54l6 600H0z"/>
+      <path fill="#a67450" d="M60 0h13l7 600H66z"/>
+      <path fill="#ffdfad" d="M-8 0H84L68 32H6zM1 40h70v6H1z"/>
+      <path fill="#101e2b" opacity=".65" d="M-8 0H84L0 155z"/>
+    </g>
+  </defs>
+  <rect width="560" height="680" fill="url(#sky)"/>
+  <circle cx="165" cy="202" r="125" fill="#edaa72"/>
+  <g transform="translate(-20 403) skewY(-24)">
+    <path fill="#101e2b" d="M0 0h620v590H0z"/>
+    <path fill="#efcb98" d="M0-67h620v50H0zM0-80h620v6H0zM0-10h620V0H0z"/>
+    <use href="#column" x="20"/><use href="#column" x="135"/>
+    <use href="#column" x="250"/><use href="#column" x="365"/><use href="#column" x="480"/>
+  </g>
+  <path fill="#071829" opacity=".76" d="M0 460l560 185v35H0z"/>
+</svg>
